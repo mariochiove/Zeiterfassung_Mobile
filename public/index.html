@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Zeiterfassung</title>
+    <meta name="description" content="Arbeitszeiten schnell und einfach per Handy erfassen." />
+    <meta name="theme-color" content="#F4F6F8" />
+
+    <!-- Installierbar als App (Android/Chrome) -->
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- iOS: „Zum Home-Bildschirm“ -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Zeiterfassung" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background-color: #f4f6f8;
+      }
+      body {
+        overflow: hidden;
+        /* Kein Zoom durch Doppeltippen, kein Hervorheben beim Antippen */
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+        overscroll-behavior: none;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+      /* Am PC: App schmal in der Mitte, wie auf dem Handy */
+      @media (min-width: 600px) {
+        html,
+        body {
+          background-color: #e1e6eb;
+        }
+        #root {
+          max-width: 480px;
+          margin: 0 auto;
+          box-shadow: 0 0 24px rgba(22, 33, 43, 0.08);
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>Bitte JavaScript aktivieren, um die App zu nutzen.</noscript>
+    <div id="root"></div>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js');
+        });
+      }
+    </script>
+  </body>
+</html>

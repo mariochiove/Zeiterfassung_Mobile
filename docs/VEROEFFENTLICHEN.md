@@ -7,6 +7,7 @@ Stand: Dezember 2026. Preise und Regeln der Stores ändern sich, bitte vor dem V
 | Weg | Kosten | Für wen |
 | --- | --- | --- |
 | **Expo Go** (QR-Code scannen) | kostenlos | Zum Testen, iOS und Android |
+| **Web-App auf Netlify** (Link / Home-Bildschirm) | kostenlos | iPhone und Android, siehe [WEB-APP-NETLIFY.md](WEB-APP-NETLIFY.md) |
 | **Android-APK über GitHub Releases** | kostenlos | Jeder Android-Nutzer kann die Datei laden und installieren |
 | **Google Play Store** | einmalig 25 US-Dollar | Offizieller Store für Android |
 | **Apple App Store / TestFlight** | 99 US-Dollar pro Jahr | Einziger Weg, die App an andere iPhones zu verteilen |

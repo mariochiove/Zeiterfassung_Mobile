@@ -47,6 +47,8 @@ Das Ziel ist eine **echte, installierbare Mobile App** für:
 - 📱 iOS (iPhone)
 - 🤖 Android
 
+Bis dahin gibt es eine kostenlose **Web-Version**, die man im Browser öffnet und auf den Home-Bildschirm legen kann. Wie das geht: [docs/WEB-APP-NETLIFY.md](docs/WEB-APP-NETLIFY.md).
+
 Die Wahl der Technik (Framework, Datenspeicherung usw.) wird im Laufe des Projekts getroffen und hier dokumentiert.
 
 ## Roadmap

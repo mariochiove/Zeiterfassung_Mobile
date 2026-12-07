@@ -21,7 +21,12 @@
       "package": "com.mariochiove.zeiterfassung"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "Zeiterfassung",
+      "shortName": "Zeiterfassung",
+      "lang": "de",
+      "themeColor": "#1E9E5A",
+      "backgroundColor": "#F4F6F8"
     }
   }
 }

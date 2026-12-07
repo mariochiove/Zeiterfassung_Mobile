@@ -57,6 +57,8 @@ Das Ziel ist eine **echte, installierbare Mobile App** für:
 
 Gebaut mit **Expo (React Native)**: ein Code für beide Systeme. Mehr dazu in [docs/ENTWICKLUNG.md](docs/ENTWICKLUNG.md), zum kostenlosen Verteilen siehe [docs/VEROEFFENTLICHEN.md](docs/VEROEFFENTLICHEN.md).
 
+Bis dahin gibt es eine kostenlose **Web-Version**, die man im Browser öffnet und auf den Home-Bildschirm legen kann: **[zeiterfassung-mobile.netlify.app](https://zeiterfassung-mobile.netlify.app)**. Wie das funktioniert: [docs/WEB-APP-NETLIFY.md](docs/WEB-APP-NETLIFY.md).
+
 ## Roadmap
 
 1. ✅ Idee und Ziel festlegen

@@ -82,6 +82,12 @@ Bis dahin gibt es eine kostenlose **Web-Version**, die man im Browser öffnet un
 
 Ideen, Wünsche oder Erfahrungen aus dem Arbeitsalltag sind herzlich willkommen. Eröffne dazu einfach ein [Issue](../../issues).
 
+## Lizenz
+
+Der Code steht unter der [MIT-0-Lizenz](LICENSE) (MIT No Attribution): Du darfst ihn frei nutzen, ändern und weitergeben, auch ohne Namensnennung. Persönliche Daten des Autors sind nicht Teil der Lizenz und dürfen nicht weiterverbreitet werden.
+
+Für **Jobangebote oder Zusammenarbeit** erreichst du mich über mein [GitHub-Profil](https://github.com/mariochiove).
+
 ---
 
 *Entwickelt von [Mario](https://github.com/mariochiove)*

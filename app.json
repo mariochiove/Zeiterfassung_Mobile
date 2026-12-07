@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Zeiterfassung",
+    "slug": "zeiterfassung-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mariochiove.zeiterfassung"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1E9E5A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.mariochiove.zeiterfassung"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

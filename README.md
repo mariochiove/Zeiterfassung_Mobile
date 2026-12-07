@@ -40,6 +40,14 @@ Die folgenden Funktionen sind **geplant** und werden Schritt für Schritt umgese
 - **Motivierend:** Ein aufgeräumtes Design, das man gerne benutzt.
 - **Zweckmäßig:** Nur das, was man im Arbeitsalltag wirklich braucht.
 
+## So funktioniert die App
+
+Alle Bildschirme der ersten Version und wie sie zusammenhängen. Jeder Pfeil zeigt, was beim Antippen passiert.
+
+![App-Ablauf: alle Bildschirme mit Pfeilen](docs/design/app-ablauf.png)
+
+Zum Vergrößern: [Bild öffnen](docs/design/app-ablauf.png) oder die [HTML-Version](docs/design/app-ablauf.html) herunterladen und im Browser öffnen.
+
 ## Plattformen
 
 Das Ziel ist eine **echte, installierbare Mobile App** für:
@@ -47,14 +55,14 @@ Das Ziel ist eine **echte, installierbare Mobile App** für:
 - 📱 iOS (iPhone)
 - 🤖 Android
 
-Die Wahl der Technik (Framework, Datenspeicherung usw.) wird im Laufe des Projekts getroffen und hier dokumentiert.
+Gebaut mit **Expo (React Native)**: ein Code für beide Systeme. Mehr dazu in [docs/ENTWICKLUNG.md](docs/ENTWICKLUNG.md), zum kostenlosen Verteilen siehe [docs/VEROEFFENTLICHEN.md](docs/VEROEFFENTLICHEN.md).
 
 ## Roadmap
 
 1. ✅ Idee und Ziel festlegen
-2. ⏳ Funktionen und Design planen
-3. ⬜ Technik auswählen
-4. ⬜ Erste Version: Start / Stopp und Tagesübersicht
+2. ✅ Funktionen und Design planen
+3. ✅ Technik auswählen
+4. ✅ Erste Version: Start / Stopp, Pausen, Nachtragen und Wochenübersicht
 5. ⬜ Testen mit echten Nutzern aus Handwerk und Logistik
 6. ⬜ Veröffentlichung im App Store und Google Play Store
 

@@ -1,6 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
 import { useState } from 'react';
-import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 import { EntryEditor } from './src/components/EntryEditor';
 import { deleteEntry, getStatus, startOfDay, upsertEntry } from './src/logic/time';
@@ -11,6 +11,14 @@ import { useEntries, useNow } from './src/useEntries';
 import type { Entry } from './src/types';
 
 type Tab = 'today' | 'overview';
+
+// Netlify blendet bei Gratis-Projekten unten rechts ein „Powered by Netlify“-Badge ein.
+// Damit es den Tab „Übersicht“ nicht verdeckt, bekommt die Menüleiste dort darunter etwas Platz.
+// Gilt nur für die Web-Version auf netlify.app, nicht für die native App oder lokal.
+const NETLIFY_BADGE_SPACE =
+  Platform.OS === 'web' && typeof window !== 'undefined' && window.location.hostname.endsWith('netlify.app')
+    ? 56
+    : 0;
 type Editing = { entry?: Entry; day: number } | null;
 
 export default function App() {
@@ -37,7 +45,7 @@ export default function App() {
         </View>
       </SafeAreaView>
 
-      <SafeAreaView edges={['bottom']} style={styles.tabBar}>
+      <SafeAreaView edges={['bottom']} style={[styles.tabBar, { paddingBottom: NETLIFY_BADGE_SPACE }]}>
         <TabButton label="Heute" active={tab === 'today'} onPress={() => setTab('today')} />
         <TabButton label="Übersicht" active={tab === 'overview'} onPress={() => setTab('overview')} />
       </SafeAreaView>

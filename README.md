@@ -4,6 +4,16 @@
 
 Zeiterfassung Mobile ist eine einfache App für iOS und Android. Sie hilft Menschen, die draußen oder unterwegs arbeiten, ihre Arbeitszeiten schnell und ohne Aufwand festzuhalten.
 
+**👉 Live-Demo ausprobieren:** [zeiterfassung-mobile.netlify.app](https://zeiterfassung-mobile.netlify.app) (läuft im Browser, auch auf dem Handy)
+
+<p align="center">
+  <img src="docs/screenshots/2-laeuft.png" alt="Arbeit läuft: Start/Stopp mit einem Tipp" width="230">
+  <img src="docs/screenshots/5-uebersicht.png" alt="Wochenübersicht der Arbeitsstunden" width="230">
+  <img src="docs/screenshots/6-nachtragen.png" alt="Arbeitszeit nachtragen" width="230">
+</p>
+
+> 🇬🇧 **In English:** A simple, mobile-first **time tracking app** for tradespeople, drivers and warehouse staff. Clock in and out with one tap, track breaks and see your weekly hours. Built with **Expo / React Native** for iOS and Android, plus a free **PWA** web version.
+
 > 🚧 **Status:** In Entwicklung. Dieses Repository dokumentiert den Weg von der Idee bis zur fertigen App.
 
 ---
